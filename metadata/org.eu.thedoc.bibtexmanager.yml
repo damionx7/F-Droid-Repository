@@ -1,0 +1,14 @@
+#https://f-droid.org/en/docs/Build_Metadata_Reference/
+#https://f-droid.org/en/docs/All_About_Descriptions_Graphics_and_Screenshots/#in-the-f-droid-repo
+AuthorName: 'Rohit'
+AuthorEmail: 'fdroid@thedoc.eu.org'
+AuthorWebSite: 'https://thedoc.eu.org'
+Donate: 'https://www.buymeacoffee.com/dr.rohit/membership'
+Categories:
+- Writing
+CurrentVersionCode: 20250519
+IssueTracker: ''
+Name: BibTex Manager
+SourceCode: ''
+Summary: 'BibTex Manager for Android devices'
+WebSite: 'https://thedoc.eu.org/bibtex-manager/'

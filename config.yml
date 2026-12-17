@@ -1,0 +1,25 @@
+# https://gitlab.com/fdroid/fdroidserver/-/blob/master/examples/config.yml
+
+# --- Android SDK ---
+sdk_path: {env: ANDROID_HOME}
+
+# --- Signing ---
+keystore: keystore.p12
+keystorepass: {env: FDROID_KEY_STORE_PASS}
+keypass: {env: FDROID_KEY_PASS}
+repo_keyalias: LENLaptop
+keydname: CN=LENLaptop, OU=F-Droid
+
+# --- Repo metadata ---
+repo_url: https://fdroid.thedoc.eu.org/repo
+repo_name: Rohit's F-Droid Repository
+repo_icon: icon.png
+repo_description: >-
+  This is a repository for personal apps built by Rohit.
+
+# --- Keep only the latest version (archive is deleted in CI) ---
+archive_older: 1
+
+# --- Optional ---
+make_current_version_link: false
+repo_maxage: 30

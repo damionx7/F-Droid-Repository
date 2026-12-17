@@ -1,0 +1,35 @@
+<p>
+Enhance your note-taking workflow with the <b>Telegraph Plugin for Zettel Notes</b>. 
+This plugin allows you to quickly publish beautifully formatted pages to Telegraph 
+directly from your notes.
+</p>
+
+<p>
+Turn your notes into clean, shareable web pages in seconds.
+</p>
+
+<p><b>✨ Features</b></p>
+<ul>
+<li>Publish notes instantly to Telegraph</li>
+<li>Clean reading experience with distraction-free pages</li>
+<li>Share links easily with friends or communities</li>
+<li>Supports Markdown content from your notes</li>
+<li>Fast and lightweight plugin</li>
+</ul>
+
+<p><b>🚀 How it works</b></p>
+<ol>
+<li>Write your note in Zettel Notes</li>
+<li>Open the plugin menu</li>
+<li>Publish the note to Telegraph</li>
+<li>Get a public link to share anywhere</li>
+</ol>
+
+<p>
+Your published page is hosted on Telegraph and can be accessed by anyone with the link.
+</p>
+
+<p><b>📌 Requirement</b></p>
+<p>
+This plugin works only with the Zettel Notes app.
+</p>

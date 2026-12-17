@@ -1,0 +1,13 @@
+#https://f-droid.org/en/docs/Build_Metadata_Reference/
+#https://f-droid.org/en/docs/All_About_Descriptions_Graphics_and_Screenshots/#in-the-f-droid-repo
+AuthorName: 'Rohit'
+AuthorEmail: 'info@thedoc.eu.org'
+AuthorWebSite: 'https://thedoc.eu.org'
+Donate: 'https://www.buymeacoffee.com/dr.rohit/membership'
+Categories:
+- Productivity
+CurrentVersionCode: 20250605
+Name: 'Random Notifications'
+SourceCode: ''
+Summary: 'Get Random Notifications through out the day.'
+WebSite: 'https://thedoc.eu.org/random-notifications/'

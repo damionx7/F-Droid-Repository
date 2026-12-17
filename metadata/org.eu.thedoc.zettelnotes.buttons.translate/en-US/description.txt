@@ -1,0 +1,6 @@
+Translate Plugin for Zettel Notes Markdown Note Taking App. 
+
+Zettel Notes application must be installed for this plugin to work.
+https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes
+
+For translation google on device mlkit is used. On first translation, language model must be downloaded from internet (~30 MB), so it will take some time. Subsequent translations will be instant.

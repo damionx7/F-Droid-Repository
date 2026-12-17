@@ -1,0 +1,5 @@
+Speed Read plugin for Zettel Notes Markdown Note Taking App.
+
+You can also share text from any app to speed read.
+
+Zettel Notes: https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes

@@ -1,0 +1,15 @@
+Categories:
+  - Reading
+License: GPL-3.0-or-later
+AuthorName: Rohit
+AuthorEmail: fdroid@thedoc.eu.org
+AuthorWebSite: https://thedoc.eu.org
+WebSite: https://www.learnxpro.com
+Donate: https://www.buymeacoffee.com/dr.rohit/membership
+
+Name: LearnXPro
+Summary: Introducing LearnXpro - Your Ultimate Learning platform
+
+AutoUpdateMode: None
+UpdateCheckMode: None
+CurrentVersionCode: 20260319

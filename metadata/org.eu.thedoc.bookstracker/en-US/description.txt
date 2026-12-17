@@ -1,0 +1,5 @@
+Book Tracker
+
+Minimalist Book Tracker based on keep it short and simple principle.
+
+Supports multiple profiles.

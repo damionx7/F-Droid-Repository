@@ -1,0 +1,1 @@
+Barcode Plugin for Zettel Notes

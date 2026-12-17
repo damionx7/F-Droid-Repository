@@ -1,0 +1,5 @@
+Document Scanner for Zettel Notes Markdown Note Taking App
+
+This plugin allows to directly insert scanned documents as pdf attachments in the corresponding note file.
+
+The captured images can be modified individually.

@@ -1,0 +1,12 @@
+AuthorName: 'Rohit'
+AuthorEmail: 'fdroid@thedoc.eu.org'
+AuthorWebSite: 'https://thedoc.eu.org'
+Donate: 'https://www.buymeacoffee.com/dr.rohit/membership'
+Categories:
+- Writing
+CurrentVersionCode: 20260826
+IssueTracker: ''
+Name: Study Helper
+SourceCode: ''
+Summary: 'Rather than rote memorisation use Study Helper to memorise difficult facts.'
+WebSite: 'https://thedoc.eu.org/study-helper/'

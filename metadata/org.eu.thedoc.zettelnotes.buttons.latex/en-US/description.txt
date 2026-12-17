@@ -1,0 +1,3 @@
+Latex Plugin for Zettel Notes Markdown Note Taking App
+
+This plugin allows you to insert supported latex variables from a list. Just search the name and click on the specific symbol to insert its latex code in Zettel Notes.

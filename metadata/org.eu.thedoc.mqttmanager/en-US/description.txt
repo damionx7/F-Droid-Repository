@@ -1,0 +1,28 @@
+MQTT Manager is a clean, ESPHome/Home Assistant–styled client for managing
+MQTT broker connections on Android.
+
+FEATURES
+
+- Manage multiple MQTT broker connections, each with its own credentials,
+  transport (TCP or WebSocket), and TLS settings
+- Subscribe to topic filters with wildcard support and per-subscription QoS
+- Publish messages with configurable QoS (0/1/2) and retain flag, with
+  real-time delivery acknowledgment from the broker
+- Live dashboard feed of incoming messages across all subscribed topics,
+  with automatic JSON formatting
+- Tap any received message to prefill it into the publish screen for quick
+  replies or retesting
+- Test a broker connection before saving it
+- Auto-reconnect with per-server enable/disable toggle
+- Message history with configurable retention per topic
+
+PRIVACY
+
+MQTT Manager connects only to the broker(s) you configure. No analytics,
+no ads, no third-party tracking. All server configurations and message
+history are stored locally on your device.
+
+BUILT WITH
+
+MQTT Manager is built with Kotlin Multiplatform and Compose Multiplatform,
+using the MQTTastic MQTT 5.0/3.1.1 client library.

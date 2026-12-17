@@ -1,0 +1,1 @@
+{"commandLine":["/Users/dev/Git/websites/fdroid-repository/.venv/bin/fdroid signindex"],"endTimestamp":1786816784991,"fdroiddata":{"commitId":"8d36c260a130ee68fcbd36a48090e23704a727ac","isDirty":true,"modifiedFiles":["metadata/com.learnxpro.android.yml"],"untrackedFiles":[]},"signed":["repo/index-v1.json","repo/entry.json"],"startTimestamp":1786796984000,"subcommand":"signindex"}

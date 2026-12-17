@@ -1,0 +1,7 @@
+Text to Speech Plugin for Zettel Notes Markdown Note Taking App. 
+
+Zettel Notes application must be installed for this plugin to work.
+https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes
+
+For speech recognition, Google app must also be installed. 
+https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox 

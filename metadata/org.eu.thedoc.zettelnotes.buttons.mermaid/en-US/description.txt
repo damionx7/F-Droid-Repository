@@ -1,0 +1,42 @@
+Turn plain text into clear diagrams, right inside your notes. The Mermaid Plugin adds Mermaid diagram support to Zettel Notes: describe a flowchart, sequence, mind map or timeline in simple text, and see it rendered instantly.
+
+This is a plugin, not a standalone app. Install Zettel Notes first, then open the plugin from the editor toolbar.
+
+WHAT YOU CAN DO
+• Write Mermaid code and preview the diagram as you type
+• Insert diagrams into any note with one tap
+• Edit an existing diagram by selecting its code and opening the plugin
+• Pinch to zoom and pan around large diagrams
+• Export diagrams as PNG or SVG to share anywhere
+• Light and dark themes that match Zettel Notes
+
+SUPPORTED DIAGRAMS
+• Flowcharts
+• Sequence diagrams
+• Class and state diagrams
+• Entity-relationship diagrams
+• Gantt charts and timelines
+• Pie charts
+• Mind maps
+• Git graphs
+
+WHY TEXT-BASED DIAGRAMS
+Mermaid diagrams are stored in your notes as plain text. They stay small, searchable, easy to edit and easy to sync or version. No dragging boxes around: just describe the structure and the plugin draws it.
+
+EXAMPLE
+flowchart LR
+Idea --> Note --> Link --> Insight
+
+PRIVATE BY DESIGN
+• Rendering happens entirely on your device
+• Works offline
+• No account, no ads, no tracking
+
+GREAT FOR
+• Study notes and concept maps
+• Project plans and task flows
+• Software architecture and API sequences
+• Decision trees and meeting notes
+• Mapping connections in your Zettelkasten
+
+Powered by the open-source Mermaid library (MIT License). Zettel Notes is not affiliated with or endorsed by the Mermaid project.

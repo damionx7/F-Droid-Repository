@@ -1,0 +1,2 @@
+⭐ Repository picker highlights the current repository
+🐛 Fixed Back in dialogs on Android 16

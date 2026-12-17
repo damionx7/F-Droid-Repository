@@ -1,0 +1,83 @@
+Introducing Zettel Notes: Your Seamless Private Zettelkasten and Markdown Note Taking Solution
+
+<h2>Why Choose Zettel Notes? 🚀</h2>
+
+1. Store your notes as separate markdown files, ensuring no vendor lock-in like other apps
+2. Easily import your existing notes by adding the repository/folder through the Repositories option in the menu
+3. Free of cost, without ads, and no hidden permissions
+4. No collection of user data (except crash reports)
+5. Offline, synchronization is optional.
+
+Application starts with a sample note. After installing, add folder / repository containing your existing notes from the repositories option in menu.
+
+<h2>Features List</h2>
+
+■ App Lock
+■ Bookmark / Pin notes
+■ Calendar View
+■ Dropbox, Git, Google Drive, WebDAV and SFTP synchronization
+■ Different types of notes stored as plain text files eg. task note, audio note, bookmark note etc.
+■ Full text search
+■ HTML tags support
+■ Keyboard Shortcuts
+■ Keys Manager
+■ Latex support
+■ Markdown Formatting
+■ Material design themes and Fonts
+■ MD / TXT / ORG file support
+■ Multiple note folders / vaults / repositories
+■ PGP key / Password encryption
+■ Plugin system
+■ Recycle Bin
+■ Saved searches
+■ Share Note as PDF, HTML, launcher shortcut or pinned notifications
+■ Share Web page or text from any app to create new note or append to existing note
+■ Sort notes by alphabetical, edited time, creation time, words, frequency of opening
+■ Subfolder support
+■ Templates
+■ Tasker Plugin
+■ Zettelkasten support
+
+<h2>Documentation</h2>
+
+Visit our documentation website for more information:
+<a>https://www.zettelnotes.com</a>
+
+<h2> Join our Community </h2>
+
+Google Group
+https://groups.google.com/g/znotes
+
+Telegram Channel
+https://t.me/zettelnotes
+
+Support Group
+https://t.me/joinchat/DZ2eFcOk3Mo4MDk1
+
+<b>Translation is available in following languages</b>
+
+■ Arabic
+■ Chinese Simplified
+■ Chinese Traditional
+■ Catalan
+■ Dutch 
+■ English
+■ French
+■ German
+■ Hindi
+■ Italian
+■ Persian
+■ Portuguese
+■ Romanian
+■ Russian
+■ Spanish
+■ Tagalog
+■ Turkish
+■ Ukrainian
+■ Vietnamese
+
+<h3>Disclaimer</h3>
+
+The software is provided "as is," without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. By using this software, you agree that the developer will not be liable for any damages, including but not limited to loss of data, revenue, or profits, arising out of or connected with the application's use.
+
+Google Drive is a trademark of Google Inc. Use of this trademark is subject to Google Permissions.

@@ -1,0 +1,14 @@
+GTD-based task and project manager with inbox capture and next actions
+
+A project and task manager built around Getting Things Done (GTD) principles.
+
+Features:
+* Inbox for quick capture, triaged into projects or actions
+* Projects list with per-project detail view
+* Global Next Actions view across all projects
+* Waiting For and Someday/Maybe lists
+* Tags for flexible categorization (replaces GTD contexts)
+* Optional Kanban board view
+* Local-first storage, no account required
+
+Built with Kotlin Multiplatform.

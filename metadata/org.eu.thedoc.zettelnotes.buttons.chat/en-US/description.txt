@@ -1,0 +1,7 @@
+AI Chat plugin for Zettel Notes Markdown Note Taking App
+
+You need to have Open AI Api key for this to work.
+
+This plugin is not affiliated with Open AI. This is an unofficial plugin and is intended to work with Zettel Notes application.
+
+https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes

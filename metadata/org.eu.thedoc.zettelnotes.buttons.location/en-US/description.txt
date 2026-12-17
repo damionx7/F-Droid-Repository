@@ -1,0 +1,3 @@
+Location Plugin for Zettel Notes Markdown Note Taking App. Main application must be installed for this plugin to work.
+
+https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes

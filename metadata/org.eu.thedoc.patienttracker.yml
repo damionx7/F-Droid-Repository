@@ -1,0 +1,8 @@
+#https://f-droid.org/en/docs/Build_Metadata_Reference/
+#https://f-droid.org/en/docs/All_About_Descriptions_Graphics_and_Screenshots/#in-the-f-droid-repo
+AuthorName: 'Rohit'
+AuthorEmail: 'info@thedoc.eu.org'
+AuthorWebSite: 'https://thedoc.eu.org'
+Donate: 'https://www.buymeacoffee.com/dr.rohit/membership'
+CurrentVersionCode: 20261011
+Name: Patient Tracker

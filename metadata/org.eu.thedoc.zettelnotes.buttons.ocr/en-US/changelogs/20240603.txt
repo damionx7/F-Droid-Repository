@@ -1,0 +1,1 @@
+⭐ Settings option to change tesseract module (Best/Fast/Standard)

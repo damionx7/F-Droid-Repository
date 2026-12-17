@@ -1,0 +1,10 @@
+Alarm plugin for Zettel Notes Markdown Note Taking App
+
+Use following format to set alarms for specific text in note or task.
+
+<tt>
+[scheduled]: <2023-10-10 10:00>
+Remind me to code.
+</tt>
+
+This will create an alarm at 10 AM on 10th October 2023. Alarm will show `Remind me to code` text in notification. Clicking this notification will take you to the specific note.

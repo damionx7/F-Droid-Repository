@@ -1,0 +1,17 @@
+TextUtils plugin for Zettel Notes Markdown Note Taking App. Main application must be installed for this plugin to work.
+
+https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes
+
+
+Following utilities are supported:
+
+- Remove Newlines
+- Split to Newlines
+- Uppercase
+- Lowercase
+- Title Case
+- Swap Case
+- Create Task List
+- Remove Task list
+- Month Table
+- Year Table

@@ -1,0 +1,5 @@
+BibTex Manager
+
+Free with no-ads and no data collection
+
+Best used with Zotero and Syncthing

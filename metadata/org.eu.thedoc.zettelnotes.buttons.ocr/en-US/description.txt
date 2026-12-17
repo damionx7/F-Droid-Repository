@@ -1,0 +1,5 @@
+Optical character recognition (OCR) plugin for Zettel Notes Markdown Note Taking App
+
+This plugin allows to capture and convert images to text and add it directly in the corresponding note file. Over 100+ languages are supported. 
+
+This plugin is based on Tesseract Open Source OCR Engine https://github.com/tesseract-ocr/tesseract.

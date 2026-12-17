@@ -1,0 +1,24 @@
+Anki plugin for Zettel Notes Markdown Note Taking App
+
+Plugin to add Anki cards from markdown file. Following formats are supported for basic QA cards.
+
+1. Heading
+
+# Question
+
+Answer
+
+2. Ruled
+
+Question
+---
+Answer
+
+3. QA
+
+Q: Question
+A: Answer
+
+Requirements:
+
+- Anki https://play.google.com/store/apps/details?id=com.ichi2.anki

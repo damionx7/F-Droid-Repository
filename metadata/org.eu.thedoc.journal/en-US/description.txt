@@ -1,0 +1,14 @@
+Zettel Journal is a simple, private journal for Android. Your entries are stored in a gocryptfs encrypted volume, so only you can read them.
+
+Features:
+- Encrypted storage: entries live in a gocryptfs volume protected by your journal password
+- Biometric unlock, plus auto-lock when you leave the app
+- Plain Markdown files with syntax highlighting while you write
+- Write today's entry, or pick any date to journal for another day
+- Create a new encrypted journal in an empty folder
+- Sync with a folder of your choice (in your phone storage)
+- Search, bookmarks, and an optional daily reminder
+- Screen protected from screenshots and the recent apps view
+- No ads, no tracking, no account
+
+Your password is never stored, and there is no password reset, so keep it safe.

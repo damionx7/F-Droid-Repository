@@ -1,0 +1,14 @@
+#https://f-droid.org/en/docs/Build_Metadata_Reference/
+#https://f-droid.org/en/docs/All_About_Descriptions_Graphics_and_Screenshots/#in-the-f-droid-repo
+AuthorName: 'Rohit'
+AuthorEmail: 'fdroid@thedoc.eu.org'
+AuthorWebSite: 'https://thedoc.eu.org'
+Donate: 'https://www.buymeacoffee.com/dr.rohit/membership'
+Categories:
+- Writing
+CurrentVersionCode: 2026100200
+IssueTracker: 'https://github.com/damionx7/Zettel-Notes-Documentation/issues'
+Name: Zettel Notes Alarm Plugin
+SourceCode: 'https://github.com/damionx7/Zettel-Notes-Plugin-Buttons/'
+Summary: 'Alarm Plugin for Zettel Notes.'
+WebSite: 'https://www.zettelnotes.com/plugins/alarm-plugin'
