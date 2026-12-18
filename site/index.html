@@ -50,7 +50,7 @@
   <div class="grid" id="apps"></div>
 </main>
 <script>
-const REPO = 'https://fdroid.thedoc.eu.org/repo';
+const REPO = 'https://f-droid.thedoc.eu.org/repo/';
 const FP = 'B1358F5B942E5676B2935B83F39E3BAA363F3FDA9E53DB62113551D14B09A173';
 const link = `${REPO}?fingerprint=${FP}`;
 document.getElementById('add').href = link.replace('https://', 'fdroidrepos://');
@@ -66,14 +66,16 @@ fetch('/repo/index-v2.json').then(r => r.json()).then(d => {
   const apps = Object.entries(d.packages).map(([id, p]) => {
     const m = p.metadata || {}, ic = loc(m.icon);
     return { id, name: loc(m.name) || id, summary: loc(m.summary) || '',
-             icon: ic ? '/repo' + ic.name : '' };
+             icon: ic ? '/repo' + ic.name : '',
+             apk: (Object.values(p.versions || {}).sort((x, y) => y.manifest.versionCode - x.manifest.versionCode)[0] || {}).file?.name };
   }).sort((x, y) => x.name.localeCompare(y.name));
   document.getElementById('count').textContent = `${apps.length} apps`;
   const grid = document.getElementById('apps');
   for (const a of apps) {
     const el = document.createElement('a');
     el.className = 'app';
-    el.href = `market://details?id=${a.id}`;
+    el.href = a.apk ? '/repo' + a.apk : '#';
+    if (a.apk) el.download = '';
     const img = document.createElement('img');
     img.alt = ''; img.loading = 'lazy';
     if (a.icon) img.src = a.icon; else img.style.visibility = 'hidden';
