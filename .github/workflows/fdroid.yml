@@ -4,12 +4,11 @@ on:
     branches: [main]
     paths: ['repo/**', 'metadata/**', 'config.yml', 'requirements.txt']
   workflow_dispatch:
-concurrency: { group: pages, cancel-in-progress: false }
-permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: fdroid, cancel-in-progress: false }
+permissions: { contents: write }
 jobs:
   publish:
     runs-on: ubuntu-latest
-    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,14 +25,13 @@ jobs:
           fdroid update --create-metadata
           rm keystore.p12
           rm -rf archive
-      - name: Build site
+      - name: Deploy to Vercel
+        env:
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
         run: |
           mkdir _site && cp -r repo _site/
-          touch _site/.nojekyll
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: _site }
-      - id: deploy
-        uses: actions/deploy-pages@v4
+          npx --yes vercel@latest deploy _site --prod --yes --token=${{ secrets.VERCEL_TOKEN }}
       - name: Commit metadata back
         run: |
           git config user.name github-actions
