@@ -2,7 +2,7 @@ name: F-Droid repo
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/fdroid.yml', 'repo/**', 'metadata/**', 'config.yml', 'requirements.txt']
+    paths: ['site/**', 'vercel.json', '.github/workflows/fdroid.yml', 'repo/**', 'metadata/**', 'config.yml', 'requirements.txt']
   workflow_dispatch:
 concurrency: { group: fdroid, cancel-in-progress: false }
 permissions: { contents: write }
@@ -31,7 +31,7 @@ jobs:
           VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
           VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
         run: |
-          mkdir _site && cp -r repo _site/
+          mkdir _site && cp -r repo _site/ && cp site/index.html vercel.json _site/
           npx --yes vercel@latest deploy _site --prod --yes --token=${{ secrets.VERCEL_TOKEN }}
       - name: Commit metadata back
         run: |

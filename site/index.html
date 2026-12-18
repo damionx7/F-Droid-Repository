@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rohit's F-Droid Repository</title>
+<link rel="icon" href="/repo/icons/icon.png">
+<style>
+  :root{--bg:#f8fafc;--card:#fff;--fg:#0f172a;--mut:#64748b;--acc:#4f46e5;--bd:#e2e8f0}
+  @media (prefers-color-scheme:dark){:root{--bg:#0b1120;--card:#111827;--fg:#e2e8f0;--mut:#94a3b8;--acc:#818cf8;--bd:#1f2937}}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.5 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--fg)}
+  main{max-width:960px;margin:0 auto;padding:32px 20px 64px}
+  header{display:flex;gap:16px;align-items:center}
+  header img{width:64px;height:64px;border-radius:16px}
+  h1{margin:0;font-size:1.6rem} p{margin:.25rem 0;color:var(--mut)}
+  .add{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;margin:28px 0;padding:20px;background:var(--card);border:1px solid var(--bd);border-radius:16px}
+  .add img{width:180px;height:180px;border-radius:8px;background:#fff;padding:6px}
+  .btn{display:inline-block;margin:8px 8px 8px 0;padding:10px 16px;border-radius:10px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600}
+  .btn.alt{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+  code{font-size:.8rem;word-break:break-all;color:var(--mut)}
+  h2{margin:32px 0 12px;font-size:1.2rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+  .app{display:flex;gap:12px;padding:12px;background:var(--card);border:1px solid var(--bd);border-radius:12px;color:inherit;text-decoration:none}
+  .app img{width:48px;height:48px;border-radius:12px;flex:none}
+  .app b{display:block} .app span{font-size:.85rem;color:var(--mut)}
+  @media (max-width:600px){.add{grid-template-columns:1fr;justify-items:center;text-align:center}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="/repo/icons/icon.png" alt="">
+    <div><h1>Rohit's F-Droid Repository</h1><p>Personal apps built by Rohit.</p></div>
+  </header>
+
+  <section class="add">
+    <a href="/repo/index.png"><img src="/repo/index.png" alt="QR code to add this repository"></a>
+    <div>
+      <b>Add to F-Droid</b>
+      <p>Scan the QR code in the F-Droid app, or tap the button on your phone.</p>
+      <a class="btn" id="add" href="#">Add repository</a>
+      <a class="btn alt" id="copy" href="#">Copy link</a>
+      <p>Fingerprint (SHA-256):</p>
+      <code id="fp"></code>
+    </div>
+  </section>
+
+  <h2 id="count">Apps</h2>
+  <div class="grid" id="apps"></div>
+</main>
+<script>
+const REPO = 'https://fdroid.thedoc.eu.org/repo';
+const FP = 'B1358F5B942E5676B2935B83F39E3BAA363F3FDA9E53DB62113551D14B09A173';
+const link = `${REPO}?fingerprint=${FP}`;
+document.getElementById('add').href = link.replace('https://', 'fdroidrepos://');
+document.getElementById('fp').textContent = FP.match(/../g).join(' ');
+document.getElementById('copy').onclick = e => {
+  e.preventDefault();
+  navigator.clipboard.writeText(link).then(() => e.target.textContent = 'Copied');
+};
+fetch('/repo/index-v1.json').then(r => r.json()).then(d => {
+  const apps = d.apps.map(a => {
+    const l = (a.localized && (a.localized['en-US'] || Object.values(a.localized)[0])) || {};
+    return { id: a.packageName, name: a.name || l.name || a.packageName,
+             summary: a.summary || l.summary || '', icon: a.icon ? `/repo/icons/${a.icon}` : '/repo/icons/icon.png' };
+  }).sort((x, y) => x.name.localeCompare(y.name));
+  document.getElementById('count').textContent = `${apps.length} apps`;
+  const grid = document.getElementById('apps');
+  for (const a of apps) {
+    const el = document.createElement('a');
+    el.className = 'app';
+    el.href = `market://details?id=${a.id}`;
+    const img = document.createElement('img');
+    img.src = a.icon; img.alt = ''; img.loading = 'lazy';
+    img.onerror = () => { img.src = '/repo/icons/icon.png'; };
+    const t = document.createElement('div');
+    const b = document.createElement('b'); b.textContent = a.name;
+    const s = document.createElement('span'); s.textContent = a.summary;
+    t.append(b, s); el.append(img, t); grid.append(el);
+  }
+}).catch(() => { document.getElementById('count').textContent = 'Apps'; });
+</script>
+</body>
+</html>

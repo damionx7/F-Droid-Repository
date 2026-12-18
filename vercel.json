@@ -1,0 +1,6 @@
+{
+  "trailingSlash": true,
+  "headers": [
+    { "source": "/repo/(.*)", "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }] }
+  ]
+}
