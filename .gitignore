@@ -10,3 +10,4 @@ repo/icons-*/
 repo/icons/*
 !repo/icons/icon.png
 repo/*/en-US/
+.DS_Store

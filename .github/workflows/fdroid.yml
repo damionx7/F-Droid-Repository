@@ -2,7 +2,7 @@ name: F-Droid repo
 on:
   push:
     branches: [main]
-    paths: ['repo/**', 'metadata/**', 'config.yml', 'requirements.txt']
+    paths: ['.github/workflows/fdroid.yml', 'repo/**', 'metadata/**', 'config.yml', 'requirements.txt']
   workflow_dispatch:
 concurrency: { group: fdroid, cancel-in-progress: false }
 permissions: { contents: write }
@@ -22,6 +22,7 @@ jobs:
         run: |
           echo "$FDROID_KEYSTORE_B64" | base64 -d > keystore.p12
           chmod 600 keystore.p12 config.yml
+          find repo -name .DS_Store -delete
           fdroid update --create-metadata
           rm keystore.p12
           rm -rf archive
