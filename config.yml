@@ -1,8 +1,5 @@
 # https://gitlab.com/fdroid/fdroidserver/-/blob/master/examples/config.yml
 
-# --- Android SDK ---
-sdk_path: {env: ANDROID_HOME}
-
 # --- Signing ---
 keystore: keystore.p12
 keystorepass: {env: FDROID_KEY_STORE_PASS}
