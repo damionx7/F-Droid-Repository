@@ -8,7 +8,7 @@ repo_keyalias: LENLaptop
 keydname: CN=LENLaptop, OU=F-Droid
 
 # --- Repo metadata ---
-repo_url: https://fdroid.thedoc.eu.org/repo
+repo_url: https://f-droid.thedoc.eu.org/repo
 repo_name: Rohit's F-Droid Repository
 repo_icon: icon.png
 repo_description: >-

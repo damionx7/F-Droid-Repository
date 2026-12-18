@@ -30,7 +30,7 @@
 <body>
 <main>
   <header>
-    <img src="/repo/icons/icon.png" alt="">
+    <img id="logo" src="/repo/icons/icon.png" alt="">
     <div><h1>Rohit's F-Droid Repository</h1><p>Personal apps built by Rohit.</p></div>
   </header>
 
@@ -59,11 +59,14 @@ document.getElementById('copy').onclick = e => {
   e.preventDefault();
   navigator.clipboard.writeText(link).then(() => e.target.textContent = 'Copied');
 };
-fetch('/repo/index-v1.json').then(r => r.json()).then(d => {
-  const apps = d.apps.map(a => {
-    const l = (a.localized && (a.localized['en-US'] || Object.values(a.localized)[0])) || {};
-    return { id: a.packageName, name: a.name || l.name || a.packageName,
-             summary: a.summary || l.summary || '', icon: a.icon ? `/repo/icons/${a.icon}` : '/repo/icons/icon.png' };
+const loc = o => o ? (o['en-US'] || Object.values(o)[0]) : undefined;
+fetch('/repo/index-v2.json').then(r => r.json()).then(d => {
+  const ri = loc(d.repo.icon);
+  if (ri) document.getElementById('logo').src = '/repo' + ri.name;
+  const apps = Object.entries(d.packages).map(([id, p]) => {
+    const m = p.metadata || {}, ic = loc(m.icon);
+    return { id, name: loc(m.name) || id, summary: loc(m.summary) || '',
+             icon: ic ? '/repo' + ic.name : '' };
   }).sort((x, y) => x.name.localeCompare(y.name));
   document.getElementById('count').textContent = `${apps.length} apps`;
   const grid = document.getElementById('apps');
@@ -72,8 +75,9 @@ fetch('/repo/index-v1.json').then(r => r.json()).then(d => {
     el.className = 'app';
     el.href = `market://details?id=${a.id}`;
     const img = document.createElement('img');
-    img.src = a.icon; img.alt = ''; img.loading = 'lazy';
-    img.onerror = () => { img.src = '/repo/icons/icon.png'; };
+    img.alt = ''; img.loading = 'lazy';
+    if (a.icon) img.src = a.icon; else img.style.visibility = 'hidden';
+    img.onerror = () => { img.style.visibility = 'hidden'; };
     const t = document.createElement('div');
     const b = document.createElement('b'); b.textContent = a.name;
     const s = document.createElement('span'); s.textContent = a.summary;
