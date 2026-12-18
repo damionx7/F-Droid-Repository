@@ -4,3 +4,9 @@ archive/
 repo/index*
 repo/entry.jar
 repo/diff/
+repo/entry.json
+repo/status/
+repo/icons-*/
+repo/icons/*
+!repo/icons/icon.png
+repo/*/en-US/
