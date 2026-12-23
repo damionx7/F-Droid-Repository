@@ -1,6 +1,0 @@
-⭐ New! `$clipboard$` variable in templates and text snippets
-⭐ Settings option to hide text selection menu entries
-⭐ Separator setting for Add to Note
-⭐ Empty note name allowed when a hidden date prefix is set
-⭐ Navigation drawer highlights the open repository
-🐛 Fix crash when sorting editor toolbar buttons
