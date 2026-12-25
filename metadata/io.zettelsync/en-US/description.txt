@@ -1,0 +1,15 @@
+  Zettel Sync is a simple, private file sync app for Android. It keeps a folder on your phone in sync with your own cloud storage, with optional end-to-end encryption.
+
+  Features:
+
+  - 🔄 Two-way sync between your phone and the cloud
+  - ☁️ Google Drive, Dropbox, OneDrive, S3, WebDAV and SFTP
+  - 🔐 Optional encryption with rclone crypt or gocryptfs
+  - 🤝 Keeps both copies when a file changes in two places
+  - ⏰ Scheduled sync, with a Wi-Fi only option
+  - 📁 Browse your files and see your sync history
+  - 🔒 App lock with biometrics, PIN or pattern
+  - 🙈 Option to hide the app in the recent apps view
+  - 🚫 No ads, no tracking, no Zettel Sync account
+
+ Google Drive and Dropbox need your own OAuth client ID.

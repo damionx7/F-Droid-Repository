@@ -1,0 +1,16 @@
+#https://f-droid.org/en/docs/Build_Metadata_Reference/
+#https://f-droid.org/en/docs/All_About_Descriptions_Graphics_and_Screenshots/#in-the-f-droid-repo
+AuthorName: 'Rohit'
+AuthorEmail: 'info@thedoc.eu.org'
+AuthorWebSite: 'https://thedoc.eu.org'
+Donate: 'https://www.buymeacoffee.com/dr.rohit/membership'
+Categories:
+  - Cloud Storage & File Sync
+  - File Encryption & Vault
+  - Writing
+CurrentVersionCode: 20261225
+IssueTracker: ''
+Name: Zettel Sync
+SourceCode: ''
+Summary: 'Encrypted Synchronization'
+WebSite: 'https://thedoc.eu.org/'
