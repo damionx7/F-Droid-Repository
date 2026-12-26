@@ -1,0 +1,2 @@
+⭐ Combine Copy and Move actions in NoteBottomSheet
+🐛 Fix memory leaks and crashes

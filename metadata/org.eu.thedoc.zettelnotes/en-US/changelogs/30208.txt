@@ -1,6 +1,0 @@
-⭐ New! Toolbar size slider (75%–300%) for editor buttons, meta keys, and group popups
-⭐ New! Reorder and toggle meta keys from the editor toolbar
-🐛 Fix URLs opening by default in Edit Mode and ignore links inside code
-🐛 Fix scroll position when switching or double-tapping between view and edit modes
-🐛 Fix SSH key picker and allow multi-line paste when setting up Git
-🐛 Fix automatic backups ignoring Maximum Files
