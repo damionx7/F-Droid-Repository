@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        # Full history (without old blobs) so each APK's last commit date can be read
+        with: { fetch-depth: 0, filter: 'blob:none' }
       - uses: actions/setup-python@v5
         with: { python-version: '3.14', cache: pip }
       - run: pip install -r requirements.txt
@@ -23,7 +25,12 @@ jobs:
           echo "$FDROID_KEYSTORE_B64" | base64 -d > keystore.p12
           chmod 600 keystore.p12 config.yml
           find repo -name .DS_Store -delete
-          fdroid update --create-metadata
+          # CI has no previous index, so fdroid would stamp every APK as added now.
+          # Date each APK by the commit that last changed it instead.
+          for apk in repo/*.apk; do
+            touch -d "@$(git log -1 --format=%ct -- "$apk")" "$apk"
+          done
+          fdroid update --create-metadata --use-date-from-apk
           rm keystore.p12
           rm -rf archive
       - name: Deploy to Vercel
