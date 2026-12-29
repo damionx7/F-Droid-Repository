@@ -1,0 +1,3 @@
+⭐ Keep folder list position when going back
+🐛 Fix widget icons on Android 17
+🐛 Fix opening and sharing files from encrypted repositories

@@ -1,3 +1,0 @@
-⭐ Shortcuts, sharing, Add to Note and plugins now ask to unlock a locked repository
-✨ Manual sync of local folder repositories works offline
-🐛 Fix app lock being skipped in some cases
