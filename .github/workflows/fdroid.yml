@@ -2,10 +2,13 @@ name: F-Droid repo
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'vercel.json', '.github/workflows/fdroid.yml', 'repo/**', 'metadata/**', 'config.yml', 'requirements.txt']
+    paths: ['site/**', '.github/workflows/fdroid.yml', 'repo/**', 'metadata/**', 'config.yml', 'requirements.txt']
   workflow_dispatch:
 concurrency: { group: fdroid, cancel-in-progress: false }
-permissions: { contents: write }
+permissions:
+  contents: write
+  pages: write
+  id-token: write
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -33,16 +36,28 @@ jobs:
           fdroid update --create-metadata --use-date-from-apk
           rm keystore.p12
           rm -rf archive
-      - name: Deploy to Vercel
-        env:
-          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      - name: Prepare _site
         run: |
-          mkdir _site && cp -r repo _site/ && cp site/index.html vercel.json _site/
-          npx --yes vercel@latest deploy _site --prod --yes --token=${{ secrets.VERCEL_TOKEN }}
+          mkdir -p _site
+          cp -r repo _site/
+          cp site/index.html _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
       - name: Commit metadata back
         run: |
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add -A metadata repo
           if ! git diff --cached --quiet; then git commit -m "Update index [skip ci]" && git push; fi
+  deploy:
+    needs: publish
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
