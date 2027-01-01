@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rohit's F-Droid Repository</title>
-<link rel="icon" href="/repo/icons/icon.png">
+<link rel="icon" href="repo/icons/icon.png">
 <style>
   :root{--bg:#f8fafc;--card:#fff;--fg:#0f172a;--mut:#64748b;--acc:#4f46e5;--bd:#e2e8f0}
   @media (prefers-color-scheme:dark){:root{--bg:#0b1120;--card:#111827;--fg:#e2e8f0;--mut:#94a3b8;--acc:#818cf8;--bd:#1f2937}}
@@ -30,12 +30,12 @@
 <body>
 <main>
   <header>
-    <img id="logo" src="/repo/icons/icon.png" alt="">
+    <img id="logo" src="repo/icons/icon.png" alt="">
     <div><h1>Rohit's F-Droid Repository</h1><p>Personal apps built by Rohit.</p></div>
   </header>
 
   <section class="add">
-    <a href="/repo/index.png"><img src="/repo/index.png" alt="QR code to add this repository"></a>
+    <a href="repo/index.png"><img src="repo/index.png" alt="QR code to add this repository"></a>
     <div>
       <b>Add to F-Droid</b>
       <p>Scan the QR code in the F-Droid app, or tap the button on your phone.</p>
@@ -64,13 +64,13 @@ const latest = p => {
   const v = Object.values(p.versions || {}).sort((x, y) => y.manifest.versionCode - x.manifest.versionCode)[0];
   return v ? { apk: v.file?.name, ver: `v${v.manifest.versionName} (${v.manifest.versionCode})` } : {};
 };
-fetch('/repo/index-v2.json').then(r => r.json()).then(d => {
+fetch('repo/index-v2.json').then(r => r.json()).then(d => {
   const ri = loc(d.repo.icon);
-  if (ri) document.getElementById('logo').src = '/repo' + ri.name;
+  if (ri) document.getElementById('logo').src = 'repo' + ri.name;
   const apps = Object.entries(d.packages).map(([id, p]) => {
     const m = p.metadata || {}, ic = loc(m.icon);
     return { id, name: loc(m.name) || id, summary: loc(m.summary) || '',
-             icon: ic ? '/repo' + ic.name : '',
+             icon: ic ? 'repo' + ic.name : '',
              ...latest(p) };
   }).sort((x, y) => x.name.localeCompare(y.name));
   document.getElementById('count').textContent = `${apps.length} apps`;
@@ -78,7 +78,7 @@ fetch('/repo/index-v2.json').then(r => r.json()).then(d => {
   for (const a of apps) {
     const el = document.createElement('a');
     el.className = 'app';
-    el.href = a.apk ? '/repo' + a.apk : '#';
+    el.href = a.apk ? 'repo' + a.apk : '#';
     if (a.apk) el.download = '';
     const img = document.createElement('img');
     img.alt = ''; img.loading = 'lazy';
